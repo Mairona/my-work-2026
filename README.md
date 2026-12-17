@@ -11,3 +11,5 @@ data_v2.csv
 ## История версий данных
 v1.0, v1.1, v2.0
 Практическая работа: проверка GitHub Actions
+## Доска проекта
+[Открыть GitHub Project Board](https://github.com/users/Mairona/projects/3)
